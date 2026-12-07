@@ -51,7 +51,10 @@ These step-by-step instructions show how to assign a financial account to a proj
    <img src="images/ppms-account-step7-optionA.png" alt="Search and select an existing account" style="max-width: 800px; width: 100%; height: auto;">
 
    **To create a new account:**
-   - Click "Create a new account (approval will be required)." Fill in the new account information on the following screen, then click **Save**.
+   - On the following screen, click "Create a new account (approval will be required)." 
+   - Fill in the account number (and sub account if necessary). Do not add anything in the "Project" field. 
+   - On the following screen, then click **Save**.
+
 
    <img src="images/ppms-account-step7-optionB.png" alt="Create a new pending account form" style="max-width: 800px; width: 100%; height: auto;">
 
