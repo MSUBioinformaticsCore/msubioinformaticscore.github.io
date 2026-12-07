@@ -51,15 +51,15 @@ These step-by-step instructions show how to assign a financial account to a proj
    <img src="images/ppms-account-step7-optionA.png" alt="Search and select an existing account" style="max-width: 800px; width: 100%; height: auto;">
 
    **To create a new account:**
-   - On the following screen, click "Create a new account (approval will be required)." 
-   - Fill in the account number (and sub account if necessary). Do not add anything in the "Project" field. 
-   - On the following screen, then click **Save**.
+   - Click "Create a new account (approval will be required)." 
+   - On the following screen, fill in the account number (and sub account if necessary). Do not add anything in the "Project" field. 
+   - Click **Save**.
 
 
    <img src="images/ppms-account-step7-optionB.png" alt="Create a new pending account form" style="max-width: 800px; width: 100%; height: auto;">
 
 8. **Assign the account to your project**
-   - Once your request is approved, the account still needs to be linked to a project. If you entered a project reference when you submitted the request, PPMS will link it automatically. If not, return to Step 2 and enter the account number in the "Financial Account number" box to assign it directly.
+   - Once your request is approved, the account still needs to be linked to a project. Return to Step 2 and enter the account number in the "Financial Account number" box to assign it directly.
 
 
 <div style="background:#EAF4EE; border-left:4px solid #18453B; padding:12px 18px; margin:24px 0;">
